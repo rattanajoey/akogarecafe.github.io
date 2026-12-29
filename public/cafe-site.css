@@ -33,6 +33,7 @@
 .cafe-masthead,
 .cafe-footer,
 .cafe-home,
+.cafe-section,
 .cafe-skip {
   color: var(--cafe-ink);
   background: var(--cafe-paper);
@@ -46,14 +47,16 @@
 
 .cafe-masthead a,
 .cafe-footer a,
-.cafe-home a {
+.cafe-home a,
+.cafe-section a {
   color: inherit;
   text-underline-offset: 0.28em;
 }
 
 .cafe-masthead a:focus-visible,
 .cafe-footer a:focus-visible,
-.cafe-home :is(a, button):focus-visible {
+.cafe-home :is(a, button):focus-visible,
+.cafe-section :is(a, button, summary):focus-visible {
   outline: 2px solid var(--cafe-wine);
   outline-offset: 3px;
 }
@@ -165,38 +168,29 @@
 }
 
 .cafe-cover {
-  display: grid;
-  align-items: center;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  gap: clamp(1.6rem, 5vw, 5rem);
-  padding-block: clamp(1.75rem, 3.5vw, 3rem) clamp(2rem, 4vw, 3rem);
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem 3rem;
+  padding-block: clamp(2.25rem, 6vw, 5.5rem) clamp(1.75rem, 4vw, 3rem);
 }
 
 .cafe-cover h1 {
-  margin: 0 0 clamp(0.8rem, 2vw, 1.5rem);
-  font: 400 clamp(5.65rem, 11vw, 10.5rem)/0.83 var(--cafe-display);
+  margin: 0;
+  font: 400 clamp(3.85rem, 10vw, 9rem)/0.88 var(--cafe-display);
   letter-spacing: -0.035em;
 }
 
 .cafe-cover h1 span {
-  display: block;
   color: var(--cafe-wine);
 }
 
 .cafe-cover p {
   margin: 0;
-  max-width: 32ch;
+  max-width: 31ch;
   color: var(--cafe-muted);
-  font-size: clamp(1rem, 1.6vw, 1.3rem);
-}
-
-.cafe-cover img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1.77;
-  object-fit: cover;
-  object-position: 50% 60%;
+  font-size: clamp(1rem, 1.6vw, 1.22rem);
 }
 
 .cafe-directory {
@@ -413,20 +407,6 @@
   .cafe-masthead-info {
     column-gap: 0.85rem;
     font-size: 0.8rem;
-  }
-
-  .cafe-cover {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
-  }
-
-  .cafe-cover h1 {
-    font-size: clamp(3.9rem, 13.4vw, 6.5rem);
-    line-height: 0.92;
-  }
-
-  .cafe-cover h1 span {
-    display: inline;
   }
 
   .cafe-directory ul,

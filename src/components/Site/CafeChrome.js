@@ -4,7 +4,7 @@ const sections = [
   { path: "/cineclub/archive/", href: "/cineclub/archive/", label: "Film Archive", description: "Explore CineClub’s monthly picks, film notes and discussion questions." },
   { path: "/shogi", href: "/#/shogi", label: "Shogi", description: "Learn how the pieces move on the interactive practice board." },
   { path: "/music", href: "/#/music", label: "Music", description: "Browse the record shelf and explore the collection." },
-  { path: "/portfolio", href: "/#/portfolio", label: "Portfolio", description: "See Joey Rattana’s apps and software projects." },
+  { path: "/portfolio", href: "/#/portfolio", label: "Portfolio", description: "Explore software projects and engineering work." },
 ];
 
 const infoPages = [
