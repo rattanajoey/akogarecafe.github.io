@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen, fireEvent } from "@testing-library/react";
+import { render, screen, fireEvent, within } from "@testing-library/react";
 import "@testing-library/jest-dom";
 import ShogiBoardComponent from "./ShogiBoardComponent";
 
@@ -32,4 +32,17 @@ test("captures, declines optional promotion once, forces final-rank promotion, a
   fireEvent.click(screen.getByRole("button", { name: "Reset Shogi board" }));
   expect(screen.getByRole("button", { name: "Player one Pawn at A3" })).toBeInTheDocument();
   expect(screen.getByRole("button", { name: "Player two Lance at A9" })).toBeInTheDocument();
+});
+
+test("shows the character for each player's selected piece on touch screens", () => {
+  render(<ShogiBoardComponent />);
+  const note = within(screen.getByRole("status"));
+
+  fireEvent.click(screen.getByRole("button", { name: "Player one Pawn at A3" }));
+  expect(note.getByRole("img", { name: "Momo" })).toBeInTheDocument();
+  expect(note.getByText("A pawn can only move one square forward.")).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole("button", { name: "Player two Pawn at I7" }));
+  expect(note.getByRole("img", { name: "Rei" })).toBeInTheDocument();
+  expect(note.queryByRole("img", { name: "Momo" })).not.toBeInTheDocument();
 });

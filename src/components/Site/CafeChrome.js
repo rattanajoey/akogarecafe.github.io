@@ -12,6 +12,15 @@ const infoPages = [
   { path: "/contact", href: "/#/contact", label: "Contact" },
 ];
 
+const socialLinks = {
+  youtube: ["YouTube", "https://www.youtube.com/c/akogarecafe"],
+  twitch: ["Twitch", "https://www.twitch.tv/akogarecafe"],
+  instagram: ["Instagram", "https://www.instagram.com/akogarecafe"],
+  x: ["X", "https://x.com/AkogareCafe_JR"],
+  github: ["GitHub", "https://github.com/rattanajoey"],
+  linktree: ["Linktree", "https://linktr.ee/akogarecafe"],
+};
+
 const footerGroups = [
   {
     label: "Guides",
@@ -21,17 +30,7 @@ const footerGroups = [
       ["Open CineClub Cafe", "https://movieclub.akogarecafe.com/"],
     ],
   },
-  {
-    label: "Elsewhere",
-    links: [
-      ["YouTube", "https://www.youtube.com/c/akogarecafe"],
-      ["Twitch", "https://www.twitch.tv/akogarecafe"],
-      ["Instagram", "https://www.instagram.com/akogarecafe"],
-      ["X", "https://x.com/AkogareCafe_JR"],
-      ["GitHub", "https://github.com/rattanajoey"],
-      ["Linktree", "https://linktr.ee/akogarecafe"],
-    ],
-  },
+  { label: "Elsewhere", links: Object.values(socialLinks) },
   {
     label: "Site info",
     links: [
@@ -72,4 +71,4 @@ function CafeFooter() {
   );
 }
 
-module.exports = { CafeHeader, CafeFooter, sections };
+module.exports = { CafeHeader, CafeFooter, sections, socialLinks };

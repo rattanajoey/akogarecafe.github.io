@@ -1,48 +1,63 @@
 import React, { useState } from "react";
-import { Dialog, DialogContent, DialogTitle } from "@mui/material";
+import { Dialog, DialogContent, DialogTitle, Grow, useMediaQuery } from "@mui/material";
 import { artists } from "../constants/MusicInfo";
 
 export default function MusicShelf() {
-  const [selectedAlbum, setSelectedAlbum] = useState(null);
-  const closeAlbum = () => setSelectedAlbum(null);
+  const [album, setAlbum] = useState(null);
+  const [open, setOpen] = useState(false);
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+
+  const openAlbum = (nextAlbum) => {
+    setAlbum(nextAlbum);
+    setOpen(true);
+  };
+  const closeAlbum = () => setOpen(false);
 
   return (
     <>
       <ul className="cafe-record-grid" aria-label="Albums">
-        {artists.map((album) => (
-          <li key={`${album.title}-${album.name}`}>
+        {artists.map((record) => (
+          <li key={record.albumCover}>
             <button
               className="cafe-record"
               type="button"
-              aria-label={`${album.title} by ${album.name}`}
+              aria-label={`${record.title} by ${record.name}`}
               aria-haspopup="dialog"
-              onClick={() => setSelectedAlbum(album)}
+              onClick={() => openAlbum(record)}
             >
-              <img src={album.albumCover} alt="" width="360" height="360" loading="lazy" />
-              <span className="cafe-record-title">{album.title}</span>
-              <span className="cafe-record-artist">{album.name}</span>
+              <span className="cafe-record-cover">
+                <img src={record.albumCover} alt="" width="360" height="360" loading="lazy" />
+              </span>
+              <span className="cafe-record-title">{record.shelfTitle || record.title}</span>
+              <span className="cafe-record-artist">{record.name}</span>
             </button>
           </li>
         ))}
       </ul>
       <Dialog
-        open={Boolean(selectedAlbum)}
+        open={open}
         onClose={closeAlbum}
         aria-labelledby="album-title"
-        maxWidth="xs"
+        aria-describedby="album-note"
+        maxWidth={false}
         fullWidth
-        slotProps={{ paper: { className: "cafe-dialog" } }}
+        slots={{ transition: Grow }}
+        transitionDuration={reduceMotion ? 0 : undefined}
+        slotProps={{ paper: { className: "cafe-record-dialog" } }}
       >
-        {selectedAlbum && (
+        {album && (
           <>
-            <DialogTitle id="album-title" className="cafe-dialog-title cafe-album-title">
-              {selectedAlbum.title}
-            </DialogTitle>
-            <button className="cafe-dialog-close" type="button" aria-label="Close album details" onClick={closeAlbum}>×</button>
-            <DialogContent className="cafe-album-content">
-              <img src={selectedAlbum.albumCover} alt={`${selectedAlbum.title} album cover`} width="360" height="360" />
-              <p className="cafe-record-artist">{selectedAlbum.name} · {selectedAlbum.year}</p>
-              <p>{selectedAlbum.description}</p>
+            <button className="cafe-record-close" type="button" aria-label="Close album details" onClick={closeAlbum} autoFocus>×</button>
+            <DialogContent className="cafe-record-detail">
+              <img src={album.albumCover} alt={`${album.title} cover artwork`} width="640" height="640" />
+              <div className="cafe-record-copy">
+                <DialogTitle id="album-title" className="cafe-record-dialog-title">{album.title}</DialogTitle>
+                <p className="cafe-record-credit">{album.name} <span aria-hidden="true">·</span> {album.year}</p>
+                <p id="album-note">{album.description}</p>
+                <a href={album.moreInfoLink} target="_blank" rel="noopener noreferrer">
+                  {album.linkLabel || "Visit the artist’s site"} <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </DialogContent>
           </>
         )}

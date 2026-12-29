@@ -84,7 +84,7 @@ const AppContent = () => {
   );
 };
 
-const cafeSections = new Set(["/shogi", "/music", "/portfolio"]);
+const cafeSections = new Set(["/shogi", "/music", "/portfolio", "/about", "/contact"]);
 const queryClient = new QueryClient();
 const Router = isBrandedDashboard(window.location) ? BrowserRouter : HashRouter;
 const OpeningStudio = ({ href }) => <Box sx={{ color: 'white', textAlign: 'center', p: 6 }}><Typography>Opening your private studio…</Typography><a href={href}>Continue to Studio Analytics</a></Box>;
