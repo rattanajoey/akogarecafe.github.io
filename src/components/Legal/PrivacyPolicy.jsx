@@ -88,7 +88,6 @@ const PrivacyPolicy = () => {
           <Typography variant="body1" paragraph color="white">
             Our website integrates with several third-party services that may
             collect information:
-            <br />• Google AdSense for advertising
             <br />• YouTube API for video content
             <br />• Twitch embeds for streaming
             <br />• Firebase for backend services
@@ -105,7 +104,6 @@ const PrivacyPolicy = () => {
             <br />• To provide and maintain our Service
             <br />• To improve user experience and website functionality
             <br />• To communicate with you regarding your inquiries
-            <br />• To display relevant advertisements through Google AdSense
             <br />• To analyze website usage and optimize performance
             <br />• To comply with legal obligations
           </Typography>
@@ -132,24 +130,6 @@ const PrivacyPolicy = () => {
             user records. Provider reporting authorization can be revoked in the
             provider's account settings. Contact us to request removal of a saved
             reporting connection.
-          </Typography>
-
-          <Divider sx={{ my: 3, backgroundColor: "rgba(255,255,255,0.1)" }} />
-
-          <Typography variant="h4" component="h2" gutterBottom color="white">
-            Google AdSense and Advertising
-          </Typography>
-          <Typography variant="body1" paragraph color="white">
-            This website uses Google AdSense to display advertisements. Google
-            AdSense uses cookies to serve ads based on your visits to this site
-            and other sites on the Internet. You may opt out of personalized
-            advertising by visiting Google's Ads Settings page.
-          </Typography>
-          <Typography variant="body1" paragraph color="white">
-            Third-party vendors, including Google, use cookies to serve ads
-            based on a user's prior visits to this website. Users may opt out of
-            Google's use of cookies by visiting the Google advertising opt-out
-            page.
           </Typography>
 
           <Divider sx={{ my: 3, backgroundColor: "rgba(255,255,255,0.1)" }} />
