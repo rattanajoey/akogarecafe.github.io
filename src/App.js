@@ -3,13 +3,10 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, HashRouter, Routes, Route, useLocation, Link as RouterLink } from "react-router-dom";
 import { Box, Button, CircularProgress, Typography } from "@mui/material";
 import "./App.css";
-import HeaderComponent from "./components/Header/HeaderComponent";
-import SpeedDialComponent from "./components/SpeedDial/SpeedDialComponent";
-import PointerFollower from "./components/PointerFollower";
-import Footer from "./components/Footer/Footer";
+import HomeComponent from "./components/Home/Home";
+import { CafeHeader, CafeFooter } from "./components/Site/CafeChrome";
 import { dashboardRedirect, isBrandedDashboard } from './config/dashboard-location';
 
-const HomeComponent = lazy(() => import("./components/Home/Home"));
 const ShogiBoardComponent = lazy(() => import("./components/Shogi/ShogiBoardComponent"));
 const MusicSection = lazy(() => import("./components/Music/MusicSection"));
 const PortfolioSection = lazy(() => import("./components/Portfolio/Portfolio"));
@@ -48,21 +45,19 @@ const AppContent = () => {
   useEffect(() => { if (redirect) window.location.replace(redirect); }, [redirect]);
   useEffect(() => {
     window.scrollTo(0, 0);
-    const titles = { "/": "Home", "/portfolio": "Joey Rattana · Portfolio", "/music": "Music Collection", "/shogi": "Shogi", "/about": "About", "/contact": "Contact", "/privacy": "Privacy Policy", "/terms": "Terms of Service", "/MovieClub": "Movie Club", "/Admin": "Admin" };
-    document.title = `${location.pathname === "/dashboard" ? "Studio Analytics" : titles[location.pathname] || "Page not found"} | Akogare Cafe`;
+    const titles = { "/portfolio": "Joey Rattana · Portfolio", "/music": "Music Collection", "/shogi": "Shogi", "/about": "About", "/contact": "Contact", "/privacy": "Privacy Policy", "/terms": "Terms of Service", "/MovieClub": "Movie Club", "/Admin": "Admin" };
+    document.title = location.pathname === "/" ? "Akogare Cafe | Film, Shogi, Music and Projects" : `${location.pathname === "/dashboard" ? "Studio Analytics" : titles[location.pathname] || "Page not found"} | Akogare Cafe`;
   }, [location.pathname]);
-  const showFooter = ["/about", "/privacy", "/terms", "/contact"].includes(location.pathname);
   const dashboard = location.pathname === "/dashboard";
   if (redirect) return <OpeningStudio href={redirect} />;
   return (
     <Box sx={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
-      <a className="skip-link" href="#main-content" onClick={(event) => {
+      <a className="cafe-skip" href="#main-content" onClick={(event) => {
         event.preventDefault();
         document.getElementById("main-content")?.focus();
       }}>Skip to content</a>
-      {!dashboard && <HeaderComponent />}
-      {!dashboard && <PointerFollower />}
-      <Box component="main" id="main-content" tabIndex={-1} sx={{ flexGrow: 1, minWidth: 0 }}>
+      {!dashboard && <CafeHeader path={location.pathname} />}
+      <Box component="main" id="main-content" tabIndex={-1} className={location.pathname === "/" ? "cafe-home" : undefined} sx={{ flexGrow: 1, minWidth: 0 }}>
         <PageBoundary key={location.pathname}>
           <Suspense fallback={<Box role="status" sx={{ color: "white", textAlign: "center", py: 8 }}><CircularProgress color="inherit" size={24} /><Typography>Loading page…</Typography></Box>}>
             <Routes>
@@ -82,8 +77,7 @@ const AppContent = () => {
           </Suspense>
         </PageBoundary>
       </Box>
-      {showFooter && <Footer />}
-      {!dashboard && <SpeedDialComponent />}
+      {!dashboard && <CafeFooter />}
     </Box>
   );
 };
