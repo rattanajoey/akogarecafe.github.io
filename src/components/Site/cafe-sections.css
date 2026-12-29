@@ -42,8 +42,7 @@
   font: 400 clamp(1.9rem, 3.1vw, 2.8rem)/1.05 var(--cafe-display);
 }
 
-.cafe-action,
-.cafe-dialog-close {
+.cafe-action {
   min-height: 44px;
   border: 1px solid var(--cafe-rule);
   background: transparent;
@@ -56,8 +55,7 @@
   padding: 0.5rem 0.85rem;
 }
 
-.cafe-action:hover,
-.cafe-dialog-close:hover {
+.cafe-action:hover {
   background: var(--cafe-blush);
 }
 
@@ -244,14 +242,46 @@
   text-align: start;
 }
 
+.cafe-music-page {
+  position: relative;
+  isolation: isolate;
+  clip-path: inset(0);
+}
+
+.cafe-music-page .cafe-section-content {
+  position: relative;
+}
+
+.cafe-record-cover {
+  display: block;
+  width: 100%;
+}
+
 .cafe-record img,
-.cafe-album-content img {
+.cafe-record-detail > img {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 1;
-  object-fit: cover;
+  object-fit: contain;
   background: var(--cafe-blush);
+  border-radius: 0.6rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cafe-record-cover {
+    transition: transform 200ms ease;
+  }
+
+  .cafe-record:active .cafe-record-cover {
+    transform: scale(0.96);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cafe-record:hover:not(:active) .cafe-record-cover {
+    transform: translateY(-5px) rotate(2deg) scale(1.04);
+  }
 }
 
 .cafe-record-title {
@@ -272,6 +302,100 @@
   font-size: 0.87rem;
 }
 
+.cafe-record-dialog.MuiPaper-root {
+  margin: 1rem;
+  width: calc(100% - 2rem);
+  max-width: 48rem;
+  max-height: calc(100% - 2rem);
+  border: 1px solid var(--cafe-rule);
+  border-radius: 1rem;
+  background: var(--cafe-paper);
+  color: var(--cafe-ink);
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+.cafe-record-dialog .cafe-record-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem clamp(1.15rem, 4vw, 2.5rem);
+  padding: clamp(1.15rem, 4vw, 2rem);
+  padding-right: clamp(2.85rem, 6vw, 3.75rem);
+}
+
+.cafe-record-dialog .cafe-record-dialog-title {
+  padding: 0;
+  font: 400 clamp(2.1rem, 5vw, 3.55rem)/1.02 var(--cafe-display);
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.cafe-record-copy p {
+  margin: 0.8rem 0 0;
+}
+
+.cafe-record-copy .cafe-record-credit {
+  margin-top: 0.5rem;
+  color: var(--cafe-wine);
+  font-weight: 650;
+}
+
+.cafe-record-copy a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  margin-top: 0.9rem;
+  padding-inline: 0.8rem;
+  border: 1px solid var(--cafe-rule);
+  border-radius: 0.4rem;
+  color: var(--cafe-wine);
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.cafe-record-copy a:hover,
+.cafe-record-close:hover {
+  background: var(--cafe-blush);
+}
+
+.cafe-record-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--cafe-rule);
+  border-radius: 50%;
+  background: var(--cafe-paper);
+  color: var(--cafe-wine);
+  cursor: pointer;
+  font: 400 1.5rem/1 system-ui, sans-serif;
+}
+
+.cafe-record-dialog :is(a, button):focus-visible {
+  outline: 2px solid var(--cafe-wine);
+  outline-offset: 2px;
+}
+
+@media (max-width: 40rem) {
+  .cafe-record-dialog .cafe-record-detail {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    padding-top: 3.6rem;
+  }
+
+  .cafe-record-detail > img {
+    width: min(100%, 16rem);
+    margin-inline: auto;
+  }
+}
+
 .cafe-dialog.MuiPaper-root {
   margin: 1rem;
   width: calc(100% - 2rem);
@@ -288,30 +412,14 @@
   font: 400 clamp(2rem, 5vw, 3rem)/1.03 var(--cafe-display);
 }
 
-.cafe-dialog :is(.cafe-album-content, .cafe-promotion-content) {
+.cafe-dialog .cafe-promotion-content {
   padding-inline: clamp(1rem, 4vw, 1.5rem);
   padding-bottom: 0.85rem;
-}
-
-.cafe-dialog .cafe-album-title {
-  padding-right: 3.75rem;
-}
-
-.cafe-dialog-close {
-  position: absolute;
-  top: 0.6rem;
-  right: 0.6rem;
-  width: 44px;
-  font-size: 1.5rem;
 }
 
 .cafe-dialog button:focus-visible {
   outline: 2px solid var(--cafe-wine);
   outline-offset: 2px;
-}
-
-.cafe-album-content p:last-child {
-  margin-bottom: 0.45rem;
 }
 
 .cafe-piece-comparison {

@@ -486,3 +486,36 @@
   align-items: center;
   min-height: 44px;
 }
+
+.cafe-pointer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1500;
+  pointer-events: none;
+}
+
+.cafe-pointer-halo {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #7c96b7;
+  filter: blur(10px);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.5);
+  transition: opacity 160ms ease, transform 300ms ease;
+}
+
+.cafe-pointer-halo.is-visible {
+  opacity: 0.5;
+}
+
+.cafe-pointer-halo.is-active {
+  opacity: 0.38;
+  transform: translate(-50%, -50%) scale(2.6);
+}
+
+@media (prefers-reduced-motion: reduce), (pointer: coarse), (max-width: 899px) {
+  .cafe-pointer { display: none; }
+}

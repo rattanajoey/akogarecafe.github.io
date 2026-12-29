@@ -18,13 +18,15 @@ const onpuAnime2 = keyframes`
 
 // Outer container
 export const OnpuContainer = styled("div")({
+  zIndex: 0,
   position: "fixed",
-  bottom: "-5vw",
+  bottom: "-3vw",
   left: "-2vw",
   width: "70vw",
   height: "calc(70vw * (19.53 / 59.37))",
   pointerEvents: "none",
   transform: "scaleX(-1) rotate(-7deg)",
+  "@media (prefers-reduced-motion: reduce)": { display: "none" },
 });
 
 // Layer Styling
@@ -32,17 +34,18 @@ export const Layer = styled("div")({
   position: "absolute",
   top: 0,
   left: 0,
-  backgroundRepeat: "no-repeat",
-  backgroundSize: "100% auto",
+  maskRepeat: "no-repeat",
+  maskSize: "100% auto",
+  backgroundColor: "var(--cafe-wine)",
   height: "100%",
   width: "100%",
-  opacity: 1,
+  opacity: 0.32,
   transformOrigin: "0 20%",
 });
 
 // Individual Layers
 export const Layer1 = styled(Layer)(({ theme }) => ({
-  backgroundImage: 'url("/music/onpu_line.png")',
+  maskImage: 'url("/music/onpu_line.png")',
   animation: `${onpuLineAnime} 5s linear infinite alternate-reverse`,
   [theme.breakpoints.down("sm")]: {
     display: "none",
@@ -50,7 +53,7 @@ export const Layer1 = styled(Layer)(({ theme }) => ({
 }));
 
 export const Layer2 = styled(Layer)(({ theme }) => ({
-  backgroundImage: 'url("/music/onpu_item1.png")',
+  maskImage: 'url("/music/onpu_item1.png")',
   animation: `${onpuAnime1} 2s linear infinite alternate-reverse`,
   [theme.breakpoints.down("sm")]: {
     display: "none",
@@ -58,7 +61,7 @@ export const Layer2 = styled(Layer)(({ theme }) => ({
 }));
 
 export const Layer3 = styled(Layer)(({ theme }) => ({
-  backgroundImage: 'url("/music/onpu_item2.png")',
+  maskImage: 'url("/music/onpu_item2.png")',
   animation: `${onpuAnime2} 2s linear infinite alternate-reverse`,
   [theme.breakpoints.down("sm")]: {
     display: "none",

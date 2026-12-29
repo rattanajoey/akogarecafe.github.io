@@ -36,6 +36,7 @@ function page({ title, description, pathname, body }) {
   <link rel="canonical" href="${site}${pathname}">
   <link rel="preload" href="/fonts/instrument-serif/latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cafe-site.css">
+  <script defer src="/cafe-pointer.js"></script>
   <link rel="stylesheet" href="/cineclub-archive.css">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
