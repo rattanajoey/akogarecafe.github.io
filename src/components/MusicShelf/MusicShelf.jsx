@@ -1,47 +1,52 @@
 import React, { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
-import { Box, Dialog, DialogContent, DialogTitle, IconButton, Typography } from "@mui/material";
-import CloseIcon from "@mui/icons-material/Close";
-import { MusicShelfWrapper, Album, AlbumCover, AlbumDetailsImg } from "./style";
+import { Dialog, DialogContent, DialogTitle } from "@mui/material";
 import { artists } from "../constants/MusicInfo";
 
-const MusicShelf = () => {
+export default function MusicShelf() {
   const [selectedAlbum, setSelectedAlbum] = useState(null);
-  const reduceMotion = useReducedMotion();
+  const closeAlbum = () => setSelectedAlbum(null);
+
   return (
-    <MusicShelfWrapper>
-      {artists.map((album) => (
-        <motion.button
-          key={`${album.title}-${album.name}`}
-          type="button"
-          aria-label={`${album.title} by ${album.name}`}
-          whileHover={reduceMotion ? {} : { scale: 1.05, rotate: 3, y: -5 }}
-          whileTap={reduceMotion ? {} : { scale: 0.95 }}
-          onClick={() => setSelectedAlbum(album)}
-          style={{ cursor: "pointer", border: 0, padding: 0, borderRadius: 12, background: "transparent" }}
-        >
-          <Album><AlbumCover src={album.albumCover} alt="" loading="lazy" /></Album>
-        </motion.button>
-      ))}
+    <>
+      <ul className="cafe-record-grid" aria-label="Albums">
+        {artists.map((album) => (
+          <li key={`${album.title}-${album.name}`}>
+            <button
+              className="cafe-record"
+              type="button"
+              aria-label={`${album.title} by ${album.name}`}
+              aria-haspopup="dialog"
+              onClick={() => setSelectedAlbum(album)}
+            >
+              <img src={album.albumCover} alt="" width="360" height="360" loading="lazy" />
+              <span className="cafe-record-title">{album.title}</span>
+              <span className="cafe-record-artist">{album.name}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
       <Dialog
         open={Boolean(selectedAlbum)}
-        onClose={() => setSelectedAlbum(null)}
+        onClose={closeAlbum}
         aria-labelledby="album-title"
-        maxWidth="sm"
+        maxWidth="xs"
         fullWidth
-        PaperProps={{ sx: { bgcolor: "#1e1e2e", color: "white", borderRadius: 3, textAlign: "center" } }}
+        slotProps={{ paper: { className: "cafe-dialog" } }}
       >
-        {selectedAlbum && <>
-          <DialogTitle id="album-title" sx={{ pt: 7, pb: 1 }}>{selectedAlbum.title}</DialogTitle>
-          <IconButton aria-label="Close album details" onClick={() => setSelectedAlbum(null)} sx={{ position: "absolute", top: 12, right: 12, color: "white" }}><CloseIcon /></IconButton>
-          <DialogContent>
-            <AlbumDetailsImg component="img" src={selectedAlbum.albumCover} alt={`${selectedAlbum.title} album cover`} />
-            <Typography sx={{ mb: 2 }}>{selectedAlbum.name} · {selectedAlbum.year}</Typography>
-            <Box sx={{ color: "rgba(255,255,255,0.8)", fontStyle: "italic" }}>{selectedAlbum.description}</Box>
-          </DialogContent>
-        </>}
+        {selectedAlbum && (
+          <>
+            <DialogTitle id="album-title" className="cafe-dialog-title cafe-album-title">
+              {selectedAlbum.title}
+            </DialogTitle>
+            <button className="cafe-dialog-close" type="button" aria-label="Close album details" onClick={closeAlbum}>×</button>
+            <DialogContent className="cafe-album-content">
+              <img src={selectedAlbum.albumCover} alt={`${selectedAlbum.title} album cover`} width="360" height="360" />
+              <p className="cafe-record-artist">{selectedAlbum.name} · {selectedAlbum.year}</p>
+              <p>{selectedAlbum.description}</p>
+            </DialogContent>
+          </>
+        )}
       </Dialog>
-    </MusicShelfWrapper>
+    </>
   );
-};
-export default MusicShelf;
+}
