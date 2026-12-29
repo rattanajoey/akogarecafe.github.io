@@ -38,7 +38,7 @@ export default function PromotionModal({ open, onClose, onPromote, piece, mandat
           ))}
         </div>
       </DialogContent>
-      <DialogActions className="cafe-promotion-actions">
+      <DialogActions className="cafe-promotion-actions" disableSpacing>
         {!mandatory && <button className="cafe-action" type="button" onClick={onClose}>Keep Original</button>}
         <button className="cafe-action cafe-action-primary" type="button" onClick={() => onPromote(piece.id, rule.promotedName, rule.promotedImage)}>
           Promote piece

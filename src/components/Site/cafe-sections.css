@@ -274,6 +274,7 @@
 
 .cafe-dialog.MuiPaper-root {
   margin: 1rem;
+  width: calc(100% - 2rem);
   max-height: calc(100% - 2rem);
   border: 1px solid var(--cafe-rule);
   border-radius: 0;
@@ -336,8 +337,18 @@
 }
 
 .cafe-dialog .cafe-promotion-actions {
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
   padding: 0.65rem clamp(1rem, 4vw, 1.5rem) 1rem;
+}
+
+.cafe-promotion-actions .cafe-action {
+  padding-inline: 0.45rem;
+}
+
+.cafe-promotion-actions .cafe-action:only-child {
+  grid-column: 1 / -1;
 }
 
 .cafe-portfolio {
@@ -454,7 +465,7 @@
   }
 
   .cafe-board-section {
-    max-width: min(34rem, max(22rem, calc(100svh - 17.25rem)));
+    max-width: min(34rem, max(22rem, calc(100svh - 18.5rem)));
   }
 }
 
