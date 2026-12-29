@@ -115,6 +115,21 @@
   text-decoration: underline;
 }
 
+.archive-identity {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.1rem clamp(0.65rem, 1.8vw, 1.4rem);
+}
+
+.archive-parent {
+  gap: 0.35rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
 .archive-brand,
 .archive-footer-brand {
   font: 400 clamp(1.8rem, 3vw, 2.35rem)/1.1 var(--display);
