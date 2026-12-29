@@ -41,7 +41,10 @@ function page({ title, description, pathname, body, isIndex = false }) {
 <body class="cineclub-archive">
   <a class="archive-skip" href="#archive-main">Skip to content</a>
   <header class="archive-masthead archive-width">
-    <a class="archive-brand" href="${base}"${isIndex ? ' aria-current="page"' : ''}>CineClub Cafe</a>
+    <div class="archive-identity">
+      <a class="archive-parent" href="/">${arrow("←")} Akogare Cafe</a>
+      <a class="archive-brand" href="${base}"${isIndex ? ' aria-current="page"' : ''}>CineClub Cafe</a>
+    </div>
     <nav aria-label="Site navigation">
       ${isIndex ? '<a href="#lineups">Lineups</a>' : `<a href="${base}">Archive</a>`}
       <a href="/guides/cineclub/">Club guide</a>
@@ -53,7 +56,10 @@ function page({ title, description, pathname, body, isIndex = false }) {
   </main>
   <footer class="archive-footer archive-width">
     <a class="archive-footer-brand" href="/">Akogare Cafe</a>
-    <nav aria-label="Cafe information">
+    <nav aria-label="Akogare Cafe pages">
+      <a href="/#/shogi">Shogi</a>
+      <a href="/#/music">Music</a>
+      <a href="/#/portfolio">Portfolio</a>
       <a href="/#/about">About</a>
       <a href="/#/contact">Contact</a>
       <a href="/#/privacy">Privacy</a>
