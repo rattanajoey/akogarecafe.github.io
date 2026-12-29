@@ -1,4 +1,7 @@
 import React, { useState } from "react";
+import { useMediaQuery } from "@mui/material";
+import MomoComponent from "../Momo/MomoComponent";
+import CustomTooltip from "../Tooltip/CustomTooltip";
 import CafePageIntro from "../Site/CafePageIntro";
 import {
   initialShogiPieces,
@@ -11,6 +14,7 @@ import { calculatePosition } from "../utils";
 import { getPromotionForMove } from "./promotion";
 
 const ShogiBoardComponent = () => {
+  const showHoverInfo = useMediaQuery("(hover: hover) and (min-width: 600px)");
   const [pieces, setPieces] = useState(initialShogiPieces);
   const [selectedPiece, setSelectedPiece] = useState(null);
   const [inspectedSquare, setInspectedSquare] = useState(null);
@@ -109,8 +113,7 @@ const ShogiBoardComponent = () => {
     setValidMoves(null);
   };
 
-  const inspectedPiece = selectedPiece || pieces.find(piece => piece.position === inspectedSquare);
-  const inspectedInfo = pieceInfo[inspectedPiece?.name];
+  const selectedInfo = pieceInfo[selectedPiece?.name];
 
   return (
     <div className="cafe-width cafe-section-content">
@@ -128,28 +131,43 @@ const ShogiBoardComponent = () => {
             <div className="cafe-shogi-grid">
               {pieces.map((piece) => {
                 const { left, top } = calculatePosition(piece.position);
+                const info = pieceInfo[piece.name];
+                const player = piece.playerTwo ? "P2" : "P1";
+                const isInspecting = showHoverInfo && inspectedSquare === piece.position && !promotionModal.open;
                 return (
-                  <button
-                    className="cafe-shogi-piece"
+                  <CustomTooltip
                     key={piece.id}
-                    type="button"
-                    aria-label={`${piece.playerTwo ? "Player two" : "Player one"} ${pieceInfo[piece.name]?.englishName || piece.name} at ${piece.position}`}
-                    aria-pressed={selectedPiece?.id === piece.id}
-                    style={{
-                      left: `${left / 450 * 100}%`,
-                      top: `${top / 450 * 100}%`,
-                      transform: piece.playerTwo ? "rotate(180deg)" : undefined,
-                    }}
-                    onClick={() => validMoves?.includes(piece.position)
-                      ? handleSquareClick(piece.position)
-                      : handlePieceClick(piece)}
-                    onFocus={() => setInspectedSquare(piece.position)}
-                    onBlur={() => setInspectedSquare(null)}
-                    onMouseEnter={() => setInspectedSquare(piece.position)}
-                    onMouseLeave={() => setInspectedSquare(null)}
+                    player={player}
+                    open={isInspecting}
+                    onClose={() => setInspectedSquare(null)}
+                    title={isInspecting && <MomoComponent text={info?.englishName || piece.name} secondLine={info?.description} player={player} />}
+                    describeChild
+                    disableInteractive
+                    disableHoverListener
+                    disableFocusListener
+                    disableTouchListener
                   >
-                    <img src={piece.image} alt="" />
-                  </button>
+                    <button
+                      className="cafe-shogi-piece"
+                      type="button"
+                      aria-label={`${piece.playerTwo ? "Player two" : "Player one"} ${info?.englishName || piece.name} at ${piece.position}`}
+                      aria-pressed={selectedPiece?.id === piece.id}
+                      style={{
+                        left: `${left / 450 * 100}%`,
+                        top: `${top / 450 * 100}%`,
+                        transform: piece.playerTwo ? "rotate(180deg)" : undefined,
+                      }}
+                      onClick={() => validMoves?.includes(piece.position)
+                        ? handleSquareClick(piece.position)
+                        : handlePieceClick(piece)}
+                      onFocus={() => setInspectedSquare(piece.position)}
+                      onBlur={() => setInspectedSquare(null)}
+                      onMouseEnter={() => setInspectedSquare(piece.position)}
+                      onMouseLeave={() => setInspectedSquare(null)}
+                    >
+                      <img src={piece.image} alt="" />
+                    </button>
+                  </CustomTooltip>
                 );
               })}
               {Array.from({ length: 81 }, (_, index) => {
@@ -173,8 +191,16 @@ const ShogiBoardComponent = () => {
             </div>
           </div>
           <div className="cafe-piece-note" role="status">
-            {inspectedInfo ? (
-              <><strong>{inspectedInfo.englishName}</strong><p>{inspectedInfo.description}</p></>
+            {selectedInfo ? (
+              showHoverInfo ? (
+                <><strong>{selectedInfo.englishName}</strong><p>{selectedInfo.description}</p></>
+              ) : (
+                <MomoComponent
+                  text={selectedInfo.englishName}
+                  secondLine={selectedInfo.description}
+                  player={selectedPiece.playerTwo ? "P2" : "P1"}
+                />
+              )
             ) : (
               <p>Select any piece to see its moves, then choose a highlighted square.</p>
             )}
