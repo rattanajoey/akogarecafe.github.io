@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link as RouterLink } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { fetchChannelVideos } from "../../utils/youtube";
-import CafeIntro from "./CafeIntro.cjs";
+import CafeIntro from "./CafeIntro";
 import Grid2 from "@mui/material/Grid2";
 import { Box, Button, Tabs, Tab, Typography, useMediaQuery } from "@mui/material";
 

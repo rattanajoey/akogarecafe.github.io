@@ -2,7 +2,7 @@ const { readFileSync, writeFileSync } = require("node:fs");
 const { resolve } = require("node:path");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
-const CafeIntro = require("../src/components/Home/CafeIntro.cjs");
+const CafeIntro = require("../src/components/Home/CafeIntro.js");
 
 const page = resolve(__dirname, "../build/index.html");
 const html = readFileSync(page, "utf8");
