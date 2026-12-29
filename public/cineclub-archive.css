@@ -1,0 +1,134 @@
+.cineclub-archive {
+  --archive-rule: #574943;
+  --archive-muted: #d1c2b9;
+  --archive-accent: #efc29d;
+  --archive-card: #25211f;
+  background: #1a1817;
+}
+
+.cineclub-archive > nav,
+.cineclub-archive > main,
+.cineclub-archive > footer,
+.archive-hero,
+.archive-year,
+.archive-film-grid,
+.archive-month-nav {
+  width: min(100%, 68rem);
+  max-width: none;
+  margin-inline: auto;
+}
+
+.archive-nav {
+  border-bottom: 1px solid var(--archive-rule);
+  padding-bottom: 0.55rem;
+}
+
+.archive-hero {
+  padding-block: clamp(1.5rem, 4vw, 3rem) 1.15rem;
+}
+
+.archive-hero > p {
+  max-width: 40rem;
+  color: var(--archive-muted);
+}
+
+.archive-year > h2 {
+  margin-block: 1.65rem 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--archive-rule);
+}
+
+.archive-index-grid,
+.archive-film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.85rem;
+}
+
+.archive-film-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.archive-index-grid,
+.archive-index-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.archive-index-grid > .archive-index-card {
+  margin-top: 0;
+}
+
+.archive-index-card,
+.archive-film {
+  min-width: 0;
+  padding: 1rem clamp(1rem, 2.7vw, 1.45rem);
+  background: var(--archive-card);
+  border: 1px solid var(--archive-rule);
+  border-radius: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.archive-index-card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.12rem;
+}
+
+.archive-index-card h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.archive-index-card ul {
+  color: var(--archive-muted);
+  line-height: 1.4;
+  margin-bottom: 0.25rem;
+}
+
+.archive-index-card li + li {
+  margin-top: 0.35rem;
+}
+
+.archive-film p.archive-film-meta {
+  margin: 0 0 0.25rem;
+  color: var(--archive-accent);
+  font-size: 0.82rem;
+}
+
+.archive-film h2 {
+  margin: 0 0 0.75rem;
+}
+
+.archive-film h3 {
+  margin: 1.15rem 0 0.4rem;
+  color: var(--archive-accent);
+  font-size: 0.95rem;
+}
+
+.archive-pick-note {
+  border-left: 2px solid var(--archive-rule);
+  padding-left: 0.75rem;
+  color: var(--archive-muted);
+}
+
+.archive-pick-note strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--archive-accent);
+}
+
+.archive-film .archive-reference {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+}
+
+.archive-month-nav {
+  padding-top: 1rem;
+}
+
+@media (max-width: 42rem) {
+  .archive-film-grid {
+    grid-template-columns: 1fr;
+  }
+}
