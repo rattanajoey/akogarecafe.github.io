@@ -12,7 +12,8 @@ function CafeIntro() {
     ),
     React.createElement(
       "nav",
-      { "aria-label": "Cafe guides" },
+      { "aria-label": "Explore Akogare Cafe" },
+      React.createElement("a", { href: "/cineclub/archive/" }, "CineClub film archive"),
       React.createElement("a", { href: "/guides/shogi/" }, "Shogi practice guide"),
       React.createElement("a", { href: "/guides/cineclub/" }, "How CineClub Cafe works")
     )

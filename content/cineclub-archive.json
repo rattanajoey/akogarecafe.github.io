@@ -1,0 +1,702 @@
+[
+  {
+    "monthId": "2026-12",
+    "intro": "Advertising, institutions, a city’s musical memory, and a ghost story give this lineup four ways to think about the stories people inherit.",
+    "films": [
+      {
+        "category": "action",
+        "title": "They Live",
+        "year": 1988,
+        "context": "John Carpenter turns the simple act of putting on sunglasses into an argument about who gets to shape what we see. The blunt slogans are funny because the images hiding them look so ordinary.",
+        "question": "Which sign or commercial changes the way you look at the city after the glasses come off?",
+        "pickNote": "The member kept the pitch short with “😎 iykyk.”"
+      },
+      {
+        "category": "drama",
+        "title": "Never Let Me Go",
+        "year": 2010,
+        "context": "The school teaches its students to accept their future so gently that politeness becomes one of the film’s most unsettling details. The restrained performances give small departures from routine real force.",
+        "question": "Which scene makes the characters’ acceptance harder to explain than their rebellion would have been?",
+        "pickNote": "The member asked, “Do we have souls?”"
+      },
+      {
+        "category": "comedy",
+        "title": "Güeros",
+        "year": 2014,
+        "context": "A search for a forgotten musician sends a few restless young people through Mexico City during a student strike. The joke is often in the gap between having somewhere to go and knowing why you’re going.",
+        "question": "Which stop on the trip exposes a divide in the city the friends normally get to ignore?",
+        "reference": "https://www.berlinale.de/en/2014/programme/20142287.html"
+      },
+      {
+        "category": "thriller",
+        "title": "Mag Mag",
+        "year": 2025,
+        "context": "Yuriyan Retriever bends the vengeful-ghost story around the wounded people who keep telling it. The shifts between laughter and fright are a way into whose version of events the film wants us to trust.",
+        "question": "When did a scene you found funny start to feel sinister, or vice versa?",
+        "pickNote": "The member went in expecting a side project and found a film that mixed the strengths of Japanese horror with echoes of its directors.",
+        "reference": "https://sitgesfilmfestival.com/en/film/2025/mag-mag"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-11",
+    "intro": "This lineup asks you to follow a body through a space. Watch what Hong Kong streets, Paris traffic, a room of dancers, and a still interrogation frame each allow their characters to do.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Time and Tide",
+        "year": 2000,
+        "context": "Tsui Hark’s action is spatially inventive enough to reward a second look at a single chase. The city’s vertical spaces make the question of who can get where as important as who fights whom.",
+        "question": "Pick an action sequence and trace the route. Which cut makes the geography clearer or deliberately throws you off?"
+      },
+      {
+        "category": "drama",
+        "title": "L’Histoire de Souleymane",
+        "year": 2024,
+        "context": "Following a delivery rider over a compressed stretch of time gives ordinary waits and interruptions the weight of deadlines. The film stays close enough to make the labor visible without turning Souleymane into an example.",
+        "question": "How does the film make you feel the cost of one delay that a customer might never notice?",
+        "pickNote": "The member picked it for the intimate view of life in exile and for how it made them reconsider the person behind a delivery order.",
+        "reference": "https://www.festival-cannes.com/f/l-histoire-de-souleymane/"
+      },
+      {
+        "category": "comedy",
+        "title": "The Testament of Ann Lee",
+        "year": 2025,
+        "context": "Mona Fastvold treats Shaker worship as a physical practice. Collective song and movement make it possible to see discipline, ecstasy, and belonging in the same room.",
+        "question": "Choose one group movement. What do you learn about the community from the bodies in that scene that dialogue could not tell you?",
+        "reference": "https://www.searchlightpictures.com/the-testament-of-ann-lee"
+      },
+      {
+        "category": "thriller",
+        "title": "Cure",
+        "year": 1997,
+        "context": "Kiyoshi Kurosawa leaves room for dread to accumulate in plain settings. Silence, distance, and a character’s position in the frame can be more disturbing than the information the scene delivers.",
+        "question": "Which apparently empty part of a scene did you find yourself watching, and what made it feel dangerous?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-10",
+    "intro": "Four very different lessons in momentum. Compare what happens when a siege, a road trip, a rehearsal, and a puzzle about strangers ask the viewer to keep up.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Assault on Precinct 13",
+        "year": 1976,
+        "context": "Carpenter makes the besieged station legible enough that a door or a window can carry the suspense. Pay attention to how long he waits before giving you a clear look at a threat.",
+        "question": "What does the movie teach you about the station before it asks you to worry about holding it?",
+        "pickNote": "The member picked a John Carpenter film they had been meaning to see."
+      },
+      {
+        "category": "drama",
+        "title": "Knockin’ on Heaven’s Door",
+        "year": 1997,
+        "context": "In this German road movie, two friends are running out of time to fulfill a modest ambition. They want to see the sea. The friendship finds room for comedy even as the characters run out of time.",
+        "question": "Which stop feels like time well spent, even though it gets the pair no closer to their destination?"
+      },
+      {
+        "category": "comedy",
+        "title": "Swing Girls",
+        "year": 2004,
+        "context": "You can hear the group becoming a band. Early mistakes give the later performance a history that a polished musical number on its own wouldn’t have.",
+        "question": "When does the group start listening to one another, and how can you hear it?"
+      },
+      {
+        "category": "thriller",
+        "title": "Following",
+        "year": 1998,
+        "context": "Christopher Nolan parcels out changes in appearance, relationships, and power in an order that makes you revise who is watching whom. The small scale makes each withheld fact noticeable.",
+        "question": "Which visual clue would you point out on a rewatch, and why would it have escaped you the first time?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-09",
+    "intro": "A rental house, a frontier town, a Berlin apartment, and a child’s view of the river at night each become a world of their own.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Marcel the Shell with Shoes On",
+        "year": 2021,
+        "context": "The documentary style gives tiny household objects the weight of scenery and ordinary routines the shape of adventure. Marcel’s confidence in describing his world is part of the joke and part of the tenderness.",
+        "question": "Which everyday object becomes most convincing as a piece of Marcel’s world?",
+        "pickNote": "The member’s pitch was “Very sweet!”"
+      },
+      {
+        "category": "drama",
+        "title": "Butch Cassidy and the Sundance Kid",
+        "year": 1969,
+        "context": "Newman and Redford’s banter keeps the partnership lively even as the West stops having room for their kind of outlaw. Listen for the moments when the jokes start sounding like a way to postpone a decision.",
+        "question": "Which exchange makes the two men seem closest, and what does it tell you they avoid saying directly?"
+      },
+      {
+        "category": "comedy",
+        "title": "Goodbye, Lenin!",
+        "year": 2003,
+        "context": "Rebuilding a vanished country inside one apartment makes history a question of labels, news footage, and family memory. The effort to protect one person turns into an accidental act of world-building.",
+        "question": "Which detail in the recreated apartment feels most like love, and which feels most like control?"
+      },
+      {
+        "category": "thriller",
+        "title": "The Night of the Hunter",
+        "year": 1955,
+        "context": "Charles Laughton composes danger through silhouettes, song, and deliberately unreal landscapes. The stylization makes the world feel exactly as large and dangerous as it looks to the children.",
+        "question": "What does one shadow or stretch of river convey that a realistic location might lose?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-08",
+    "intro": "A fantasy, a documentary, a romance, and an animated thriller each make a bargain with the story they’re telling about survival.",
+    "films": [
+      {
+        "category": "action",
+        "title": "The NeverEnding Story",
+        "year": 1984,
+        "context": "The distance between a child reading and the world inside the book keeps changing. The film makes attention itself feel like something a character can offer.",
+        "question": "At what point did reading start to feel like an action with consequences?"
+      },
+      {
+        "category": "drama",
+        "title": "Salesman",
+        "year": 1969,
+        "context": "The Maysles brothers turn a sales pitch into a test of who can endure rejection and try the same words again. Listening to the people on the other side of the door changes what the pitch means.",
+        "question": "Which buyer or prospective buyer most disrupts the rhythm the salesmen depend on?"
+      },
+      {
+        "category": "comedy",
+        "title": "Warm Bodies",
+        "year": 2013,
+        "context": "The zombie romance gets comedy out of the difference between R’s inward voice and what he can manage to say aloud. It also gives physical details, from posture to heartbeat, the job of showing change.",
+        "question": "What does a gesture tell Julie about R before he has the words to tell her himself?"
+      },
+      {
+        "category": "thriller",
+        "title": "Jin-Roh: The Wolf Brigade",
+        "year": 1999,
+        "context": "The wolf tale running alongside the political thriller gives its formal uniforms and enclosed spaces the force of a fable. Watch how often a doorway or tunnel decides who can see whom.",
+        "question": "When does the fairy tale sharpen your sense of the characters’ choices, and when does it seem to close them down?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-07",
+    "intro": "Institutions hover over these films even when the action takes place in a room, a school, a house, or a landscape that seems abandoned.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Stalker",
+        "year": 1979,
+        "context": "Tarkovsky makes a journey through ruins into an exercise in duration. The guide’s warnings and the sounds around the travelers can make a short distance feel more uncertain than a long one.",
+        "question": "Which stretch of waiting changed what you expected the Zone to do?"
+      },
+      {
+        "category": "drama",
+        "title": "One Flew Over the Cuckoo's Nest",
+        "year": 1975,
+        "context": "The ward’s routines teach viewers what power looks like when it arrives on a schedule. The group scenes leave space to notice patients who react very differently to McMurphy’s challenge.",
+        "question": "Which of the other patients changes your reading of a confrontation most, and how?"
+      },
+      {
+        "category": "comedy",
+        "title": "Lemonade Mouth",
+        "year": 2011,
+        "context": "Putting the band together in detention gives the musical a small place to begin. Its performances are most interesting when the group finds a public voice after learning whose voice had been getting ignored.",
+        "question": "Which member’s contribution most changes how the band sounds or acts together?"
+      },
+      {
+        "category": "thriller",
+        "title": "La Cérémonie",
+        "year": 1995,
+        "context": "Claude Chabrol turns household work and polite conversation into suspense. The practical question of who can read something becomes inseparable from who gets to make demands in the house.",
+        "question": "Choose an ordinary exchange between employer and employee. What information does one person have that the other underestimates?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-06",
+    "intro": "Watch how concrete decisions bring loyalty, martial traditions, public funding rules, and revolutionary commitments into view.",
+    "films": [
+      {
+        "category": "action",
+        "title": "The Killer",
+        "year": 1989,
+        "context": "John Woo gives the hitman and the detective an increasingly shared idea of loyalty. Look at how the action makes room for pauses and glances before it accelerates again.",
+        "question": "Which look or hesitation does more to establish trust than the characters’ talk about honor?"
+      },
+      {
+        "category": "drama",
+        "title": "The Grandmaster",
+        "year": 2013,
+        "context": "The fights are also encounters between traditions. Wong Kar-wai’s changes of scale, from a foot on a surface to a whole room, make technique and memory share the frame.",
+        "question": "Which close detail in a fight tells you something about the person using that technique?"
+      },
+      {
+        "category": "comedy",
+        "title": "Basic Sanitation, the Movie",
+        "year": 2007,
+        "context": "The villagers can get money for a fiction film when they cannot get it for a sewage project. The resulting production turns local workarounds into a comedy about which needs institutions recognize.",
+        "question": "What does the film crew learn about its own community while trying to satisfy the grant?",
+        "reference": "https://www.festivaldorio.com.br/br/edicoes-anteriores/2025/filmes/saneamento-basico-o-filme"
+      },
+      {
+        "category": "thriller",
+        "title": "The Baader Meinhof Complex",
+        "year": 2008,
+        "context": "The film asks viewers to keep up with a movement as it changes tactics, public visibility, and internal relationships. The pace raises a question about how much time viewers get to think between events.",
+        "question": "Where did the film’s speed help you grasp the group’s momentum, and where did you want it to pause?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-05",
+    "intro": "The lineup crosses animation, workplace drama, satire, and gothic action. Compare how each genre controls the distance between the viewer and someone in trouble.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Millennium Actress",
+        "year": 2001,
+        "context": "Satoshi Kon lets a film role flow directly into a memory and then into another role. Familiar gestures keep the story emotionally legible even when its locations and periods keep changing.",
+        "question": "Pick one transition between a role and a memory. What makes the two moments belong together?"
+      },
+      {
+        "category": "drama",
+        "title": "Another Day of Hope",
+        "year": 2023,
+        "context": "A food-delivery company provides a perspective on the obligations and compromises hidden inside an ordinary order. Its workplace world is worth comparing with the rider’s point of view in November’s Souleymane’s Story.",
+        "question": "Which decision seems reasonable to one person in the company and costly to someone elsewhere in the system?",
+        "reference": "https://www.litrust.cn/en/works/b0c9aa73"
+      },
+      {
+        "category": "comedy",
+        "title": "Four Lions",
+        "year": 2010,
+        "context": "The group’s petty disagreements collide with the gravity of what they intend to do. The comedy often comes from letting their incompetence play out for one beat longer than expected.",
+        "question": "When does an argument that starts out ridiculous become genuinely frightening?"
+      },
+      {
+        "category": "thriller",
+        "title": "Vampire Hunter D: Bloodlust",
+        "year": 2000,
+        "context": "The chase draws power from its night landscapes and from the uncertainty of what the people doing the pursuing really understand. Costume and silhouette tell a story about allegiance before anyone explains it.",
+        "question": "Which character’s design first made you assume you knew what side they were on?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-04",
+    "intro": "These picks approach danger and responsibility from very different sizes of story, from a patrol in the jungle to a child on the road and a family gathered indoors.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Predator",
+        "year": 1987,
+        "context": "The very qualities that make the soldiers look confident at the beginning become less useful as the jungle takes away their ability to read the situation. Sound and point of view change who appears to be hunting whom.",
+        "question": "Which moment made you feel the creature had the advantage in the jungle?"
+      },
+      {
+        "category": "drama",
+        "title": "Fanny and Alexander",
+        "year": 1982,
+        "context": "The richly crowded household and the much stricter home that follows make color, space, and furnishings part of a child’s emotional experience. Look for the persistence of storytelling in both places.",
+        "question": "Which room gives you the clearest idea of what Alexander wants to believe about his family?"
+      },
+      {
+        "category": "comedy",
+        "title": "Kikujiro",
+        "year": 1999,
+        "context": "Takeshi Kitano finds comedy in the prickliness of a reluctant companion and in the improvised games that build between travelers. The detours are where the relationship becomes visible.",
+        "question": "Which game makes the companionship feel different from the way it did at the start?"
+      },
+      {
+        "category": "thriller",
+        "title": "Detention (返校)",
+        "year": 2019,
+        "context": "The school corridors and classrooms carry both supernatural fear and the memory of repression during Taiwan’s White Terror. The setting lets the film make institutional danger feel personal.",
+        "question": "Which object or part of the school did you read differently once you understood the source of the students’ fear?",
+        "reference": "https://www.vtwff.ca/2021/detention/"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-03",
+    "intro": "Across four settings, people have to reckon with the stories others tell about them. Watch how those stories affect what they can do.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Solaris",
+        "year": 1972,
+        "context": "Tarkovsky finds the stakes of science fiction in recognizably human gestures. The station’s visitor forces the characters to decide whether their explanations about memory tell them enough about what they owe someone.",
+        "question": "Which moment changes your view of what Kelvin is responsible for, regardless of his explanation?"
+      },
+      {
+        "category": "drama",
+        "title": "Grey Gardens",
+        "year": 1975,
+        "context": "Little Edie’s addresses to the camera make performance part of a documentary about two people living together. Look at how often the frame lets them present themselves and how often the space interrupts that presentation.",
+        "question": "Which moment does the camera feel like an audience Little Edie wants, and which moment feels more intrusive?"
+      },
+      {
+        "category": "comedy",
+        "title": "The Last Dance",
+        "year": 2024,
+        "context": "A former wedding planner entering the funeral trade lets Anselm Chan set practical problems beside ritual obligations. The mix of humor and grief gives the rituals time to acquire meaning beyond their appearance.",
+        "question": "What does the tension between making a living and caring for a bereaved family reveal in one early scene?",
+        "reference": "https://www.trinitycineasia.com/en/movie/the-last-dance"
+      },
+      {
+        "category": "thriller",
+        "title": "No Other Choice",
+        "year": 2025,
+        "context": "Park Chan-wook turns insecurity around work into dark comedy with startling shifts of control within individual scenes. Track how often a home or object appears to justify a character’s choices to himself.",
+        "question": "Which ordinary possession or domestic routine makes the film’s idea of success feel most absurd?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-02",
+    "intro": "Skill, routine, and image-making are this month’s recurring concerns. Each film finds tension in an activity people do repeatedly, whether it’s fighting, driving, crossing a city, or recording it.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Throw Down",
+        "year": 2004,
+        "context": "Johnnie To’s judo drama makes a bout a way to approach somebody as much as a contest. Watch where the film puts its quietest exchanges in relation to its most physical ones.",
+        "question": "Which match tells you the most about a relationship without anyone having to explain it?"
+      },
+      {
+        "category": "drama",
+        "title": "The Equation of Love and Death",
+        "year": 2008,
+        "context": "A driver’s search for her missing fiancé gives the intersections of a crime story an emotional center. A taxi puts strangers together just long enough for a detail from one life to change another.",
+        "question": "Which encounter feels like coincidence at first and takes on a different weight later?",
+        "reference": "https://www.sansebastianfestival.com/2008/sections_and_films/zabaltegi_new_directors/7/560158/in"
+      },
+      {
+        "category": "comedy",
+        "title": "Sonnenallee",
+        "year": 1999,
+        "context": "The comedy finds ordinary teenage invention on a street close to the Berlin Wall. Their everyday concerns show how closely the border shapes daily life.",
+        "question": "Which bit of teenage improvisation gets at life near the border more clearly than exposition would?"
+      },
+      {
+        "category": "thriller",
+        "title": "Benny’s Video",
+        "year": 1992,
+        "context": "Michael Haneke gives the camera inside the story its own cold authority. The difference between seeing what a recording contains and caring about what it shows is central to the film’s discomfort.",
+        "question": "When did watching a screen within the film change your emotional distance from what was happening?"
+      }
+    ]
+  },
+  {
+    "monthId": "2026-01",
+    "intro": "A prison community, a journey through the outback, a sprawling romance, and a domestic thriller put very different kinds of pressure on their central relationships.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Carandiru",
+        "year": 2003,
+        "context": "The prison doctor’s perspective makes room for specific lives before the crowd becomes an image of catastrophe. Notice what the distinct voices and routines let the later scenes mean.",
+        "question": "Which smaller story most changed how you understood the shared life of the prison?"
+      },
+      {
+        "category": "drama",
+        "title": "Walkabout",
+        "year": 1971,
+        "context": "The film sets ways of observing and moving through the landscape side by side. Its cuts and changes in sound ask you to notice when the characters take the same view for granted and when they do not.",
+        "question": "Where does the editing suggest two characters see the same place in fundamentally different ways?"
+      },
+      {
+        "category": "comedy",
+        "title": "Love Exposure",
+        "year": 2008,
+        "context": "Sion Sono lets religious guilt, performance, obsession, and pulp comedy take turns steering the film. Its length allows an early comic device to become more troubling when it returns in a different context.",
+        "question": "What recurring image or gesture changed meaning most by the time you saw it again?"
+      },
+      {
+        "category": "thriller",
+        "title": "A Wolf at the Door",
+        "year": 2013,
+        "context": "Shifting accounts of an intimate relationship turn the viewer into an unreliable judge. The film uses each retelling to move the boundary between what an observer can know and what they assume.",
+        "question": "Which new piece of information made you rethink the way you had assigned blame?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-12",
+    "intro": "Screens and spaces complicate everyday life here. A movie theater, a holiday recording, a glass-walled city, and a vehicle moving through conflict will each reward close attention to the frame.",
+    "films": [
+      {
+        "category": "action",
+        "title": "The Purple Rose of Cairo",
+        "year": 1985,
+        "context": "The film makes the movie screen a literal boundary and lets a working life outside the theater press against the fantasy inside it. Moments of movie magic carry the cost of what waits when the lights come up.",
+        "question": "Which small detail of Cecilia’s everyday life gives her time at the movies its greatest emotional weight?"
+      },
+      {
+        "category": "drama",
+        "title": "Aftersun",
+        "year": 2022,
+        "context": "Charlotte Wells uses a holiday recording alongside images that feel like memory trying to get past the camera. Small gaps between the two create room for questions Sophie could not have asked as a child.",
+        "question": "Which gesture seems ordinary in the moment and changes meaning after you’ve had time to sit with the film?"
+      },
+      {
+        "category": "comedy",
+        "title": "PlayTime",
+        "year": 1967,
+        "context": "Jacques Tati lets several visual jokes unfold across the same wide space. Reflections and background sounds reward the curiosity to look away from the most obvious subject.",
+        "question": "What gag did you notice at the edge of the frame, and how did the film guide you toward it?"
+      },
+      {
+        "category": "thriller",
+        "title": "Children of Men",
+        "year": 2006,
+        "context": "The sustained movement through crowded spaces lets hope and danger occupy the same shot. A glance at the background can make the world feel larger than the immediate chase.",
+        "question": "Pick a long take. What background detail changes the way you understand the people in the foreground?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-11",
+    "intro": "Four films test what we do with partial evidence, from a note to oneself to a letter, one moment on a family holiday, and something found in a stranger’s house.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Memento",
+        "year": 2000,
+        "context": "Tattoos, photographs, and notes give Leonard’s investigation the appearance of a reliable system. The film’s order makes the viewer feel what that system leaves out.",
+        "question": "Which of Leonard’s records felt most trustworthy at first, and what did its presentation encourage you to overlook?"
+      },
+      {
+        "category": "drama",
+        "title": "Central Station",
+        "year": 1998,
+        "context": "A letter-writer’s work is an unusually revealing way into trust. The journey makes it possible to watch how listening and practical help replace some of the judgments the characters begin with.",
+        "question": "Which act of help first changes how you understand Dora’s relationship to Josué?"
+      },
+      {
+        "category": "comedy",
+        "title": "Force Majeure",
+        "year": 2014,
+        "context": "Ruben Östlund lets an awkward incident replay in conversation, with different people choosing what to emphasize. The brutal comedy sits in the gap between the event and the story a family can bear to tell about it.",
+        "question": "What does one witness’s presence change about how the family talks through the incident?"
+      },
+      {
+        "category": "thriller",
+        "title": "Bad Samaritan",
+        "year": 2018,
+        "context": "A break-in begins with information gathered for a small con and suddenly poses a much larger responsibility. The film finds tension in the risk involved in being believed about what was found.",
+        "question": "What makes the discovery harder to act on after the character leaves the house?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-10",
+    "intro": "A blood sample, a record of harm, a borrowed apartment, and evidence of a haunting all change meaning according to who gets to decide what counts.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Gattaca",
+        "year": 1997,
+        "context": "In a world where a trace of skin is treated as a prediction, the rituals of getting through an ordinary workday become suspenseful. The clean surfaces make the hidden effort to pass feel all the more physical.",
+        "question": "Which routine best shows the gap between what an institution thinks it measures and what a person can do?"
+      },
+      {
+        "category": "drama",
+        "title": "Black Box Diaries",
+        "year": 2024,
+        "context": "Shiori Itō puts the work of building a public record at the center of the documentary. In a group discussion, keep the focus on the film’s depiction of evidence and institutions, and give people room to step back.",
+        "question": "Which filmmaking choice shows the work involved in making an institution take someone’s account seriously?"
+      },
+      {
+        "category": "comedy",
+        "title": "The Apartment",
+        "year": 1960,
+        "context": "Billy Wilder ties office ambition to the use of one cramped private space. The comedy makes the exchange easy to understand before letting its human costs become hard to ignore.",
+        "question": "How does the apartment feel different depending on who believes they have a right to be there?"
+      },
+      {
+        "category": "thriller",
+        "title": "The Apparition",
+        "year": 2012,
+        "context": "The idea that belief could give a threat power changes the normal ghost-story question of how much investigation to do. Watch what knowledge seems to promise and what it actually costs the characters.",
+        "question": "When does looking for proof feel protective, and when does the film make the same impulse feel dangerous?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-09",
+    "intro": "The films this month find ways to put history, friendship, and violence into genre stories. The question is which details survive when the genre changes what you expect.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Bacurau",
+        "year": 2019,
+        "context": "A small Brazilian town is introduced through its people and rhythms before the film asks viewers to take stock of an outside threat. That familiarity matters once the genre shifts gears.",
+        "question": "Which early detail about the town becomes most important once you realize what the film is doing?"
+      },
+      {
+        "category": "drama",
+        "title": "Holes",
+        "year": 2003,
+        "context": "The labor of digging in the present sits beside stories the camp would rather forget. The jumps in time reward looking for a concrete object or phrase that survives between generations.",
+        "question": "Which repetition first made two different periods in the film seem connected?"
+      },
+      {
+        "category": "comedy",
+        "title": "Swiss Army Man",
+        "year": 2016,
+        "context": "The movie’s strange practical jokes become ways of talking about loneliness and shame. Its homemade quality keeps the friendship feeling surprisingly specific even at its most absurd.",
+        "question": "Which joke becomes unexpectedly tender once you understand what Hank is trying to tell Manny?"
+      },
+      {
+        "category": "thriller",
+        "title": "Oldboy",
+        "year": 2003,
+        "context": "Park Chan-wook makes the demand for an explanation feel as urgent as the demand for revenge. Some details are best discussed after everyone has watched, especially where an answer changes your sense of an earlier scene.",
+        "question": "Without revealing the ending first, pick a repeated image. How does its meaning shift between appearances?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-08",
+    "intro": "Movement has very different meanings across this slate. A convoy, a pilgrimage, a pair of friends in a city, and a police unit all travel according to different rules.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Sicario",
+        "year": 2015,
+        "context": "The film turns procedures and geography into anxiety. Keep track of who gets an explanation, who gets an order, and where the difference between the two is felt most sharply.",
+        "question": "Which moment made knowing less than the other people in the scene feel most dangerous?"
+      },
+      {
+        "category": "drama",
+        "title": "Paths of the Soul",
+        "year": 2015,
+        "context": "Repeated prostrations make the physical time of a pilgrimage central to the film. The pauses for meals, repairs, and conversation keep the travelers’ ordinary needs alongside their devotion.",
+        "question": "What does seeing the same movement many times let you understand that seeing it once could not?",
+        "reference": "https://icarusfilms.com/if-paths"
+      },
+      {
+        "category": "comedy",
+        "title": "Robot Dreams",
+        "year": 2023,
+        "context": "The animated film builds a friendship and a city largely from gesture, sound, and routines. Its attention to ordinary places gives separation a map the viewer can remember.",
+        "question": "Which repeated route, sound, or piece of daily business best carries feeling without dialogue?"
+      },
+      {
+        "category": "thriller",
+        "title": "Elite Squad",
+        "year": 2007,
+        "context": "The squad’s training and the narration invite close attention to how an institution explains its own actions. Compare the ideas the narrator insists on with the details the images leave available.",
+        "question": "Where did the images complicate the narrator’s explanation of what should happen?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-07",
+    "intro": "An epic fall, a life told through theater, a martial-arts sports comedy, and a family crisis shaped by ritual all draw on very different kinds of spectacle.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Star Wars: Episode III – Revenge of the Sith",
+        "year": 2005,
+        "context": "Known outcomes leave room to notice the choices and fears that bring them about. The film gives changes in loyalty a physical register through staging and repeated gestures.",
+        "question": "Which scene made the coming break feel like a choice someone might still have avoided?"
+      },
+      {
+        "category": "drama",
+        "title": "南海十三郎 The Mad Phoenix",
+        "year": 1997,
+        "context": "A dramatist’s rise through Cantonese opera gives the film a way to depict both the pleasures and demands of making work for performers and an audience. Listen for the difference between the confidence of the work and the speaker’s confidence offstage.",
+        "question": "Which scene best conveys the pleasure of writing for an audience and the cost of depending on that audience?",
+        "reference": "https://www.filmarchive.gov.hk/en/web/hkfa/2024/literature/pe-event-2024-literature-fs-film16.html"
+      },
+      {
+        "category": "comedy",
+        "title": "Shaolin Soccer",
+        "year": 2001,
+        "context": "Stephen Chow treats sports rules as a setup for martial-arts gags. The pleasure comes partly from seeing a team of distinct oddballs invent a way to play together.",
+        "question": "Which player’s unusual skill most changes the team’s idea of what a soccer move can be?"
+      },
+      {
+        "category": "thriller",
+        "title": "The Story of Southern Islet 南巫",
+        "year": 2020,
+        "context": "A woman looking for help for her husband encounters different ways of explaining illness and obligation. The local rituals give the film’s strangeness a social and physical setting.",
+        "question": "In which encounter did another person’s explanation make you see the family’s problem differently?",
+        "reference": "https://www.oslofilmfest.com/films/the-story-of-southern-islet-2/"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-06",
+    "intro": "This lineup ranges from a fairy tale to school surveillance, a graduation musical, and body horror. Across all four, ask what happens when other people get to decide how you should be seen.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Penelope",
+        "year": 2006,
+        "context": "The film uses fairy-tale rules to make a family’s obsession with appearances visible. Watch the difference between the pressure the family puts on Penelope and the life she begins to imagine on her own.",
+        "question": "Which change in where Penelope spends her time most changes who gets to define her?"
+      },
+      {
+        "category": "drama",
+        "title": "Happyend",
+        "year": 2024,
+        "context": "A prank and the surveillance that follows give Neo Sora a concrete way to show how friends respond differently to the same pressure. The city feels close to the school even when the students are inside it.",
+        "question": "Which scene makes it clearest that two friends are living through the same events differently?",
+        "reference": "https://www.labiennale.org/en/cinema/2024/orizzonti/happyend"
+      },
+      {
+        "category": "comedy",
+        "title": "High School Musical 3: Senior Year",
+        "year": 2008,
+        "context": "The graduation story turns decisions about the future into performances people can borrow, share, and challenge. Watch for the difference between a character’s public confidence on stage and what the rest of the film lets you see.",
+        "question": "Which musical number best expresses a choice a character has trouble saying out loud?",
+        "reference": "https://movies.disney.com/high-school-musical-3-senior-year"
+      },
+      {
+        "category": "thriller",
+        "title": "The Substance",
+        "year": 2024,
+        "context": "Coralie Fargeat gives the demand to remain desirable an exaggerated material form. Repetition and close-up make the film’s pressure feel bodily even before the story pushes it to extremes.",
+        "question": "Which recurring image turns an instruction about beauty into something you can feel physically?"
+      }
+    ]
+  },
+  {
+    "monthId": "2025-05",
+    "intro": "The earliest published lineup pairs an epic about a family splitting apart with films about the stories people tell to protect, understand, and entertain one another.",
+    "films": [
+      {
+        "category": "action",
+        "title": "Ran",
+        "year": 1985,
+        "context": "Kurosawa uses color and distance to give family conflict the clarity of a diagram even when an army fills the screen. The film rewards asking what spectators can see that a figure inside the action cannot.",
+        "question": "Pick a wide shot where a color tells you something a character does not know yet. What does that distance do to your sympathy?"
+      },
+      {
+        "category": "drama",
+        "title": "Life Is Beautiful",
+        "year": 1997,
+        "context": "The father’s effort to turn danger into a game raises difficult questions about protecting a child through storytelling. The comedy has a different weight once the setting changes, which makes it worth discussing the two parts together.",
+        "question": "Which early comic habit feels most changed when the father uses it under pressure?"
+      },
+      {
+        "category": "comedy",
+        "title": "The Way He Looks",
+        "year": 2014,
+        "context": "The shift from familiar friendship to new desire takes shape through small choices about company, privacy, and independence. The coming-of-age story gives its young lead interests beyond how other people perceive his blindness.",
+        "question": "Which everyday decision makes Leonardo’s growing independence most concrete?"
+      },
+      {
+        "category": "thriller",
+        "title": "Scary Movie 4",
+        "year": 2006,
+        "context": "The parody takes recognizable horror setups and changes the timing or stakes until the structure becomes a joke. It works as a way to notice how much suspense depends on an audience knowing the expected pattern.",
+        "question": "Which joke works because you knew exactly what the scene was setting up, and which works without that context?"
+      }
+    ]
+  }
+]
