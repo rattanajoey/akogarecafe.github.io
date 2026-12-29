@@ -1,134 +1,508 @@
-.cineclub-archive {
-  --archive-rule: #574943;
-  --archive-muted: #d1c2b9;
-  --archive-accent: #efc29d;
-  --archive-card: #25211f;
-  background: #1a1817;
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/fonts/instrument-serif/latin-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-.cineclub-archive > nav,
-.cineclub-archive > main,
-.cineclub-archive > footer,
-.archive-hero,
-.archive-year,
-.archive-film-grid,
-.archive-month-nav {
-  width: min(100%, 68rem);
-  max-width: none;
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/fonts/instrument-serif/latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.cineclub-archive {
+  --paper: #f5efe5;
+  --ink: #241c19;
+  --muted: #67544c;
+  --wine: #762a2b;
+  --rule: #c7b4a7;
+  --blush: #ebdbd0;
+  --display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --gutter: clamp(1.125rem, 4.5vw, 4.5rem);
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.cineclub-archive *,
+.cineclub-archive *::before,
+.cineclub-archive *::after {
+  box-sizing: border-box;
+}
+
+.cineclub-archive :where(h1, h2, h3, p, ul) {
+  margin: 0;
+}
+
+.cineclub-archive :where(ul) {
+  padding: 0;
+  list-style: none;
+}
+
+.cineclub-archive a {
+  color: inherit;
+  text-underline-offset: 0.28em;
+}
+
+.cineclub-archive a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.archive-width {
+  width: min(calc(100% - 2 * var(--gutter)), 82rem);
   margin-inline: auto;
 }
 
-.archive-nav {
-  border-bottom: 1px solid var(--archive-rule);
-  padding-bottom: 0.55rem;
+.archive-skip {
+  position: absolute;
+  z-index: 2;
+  top: 0.75rem;
+  left: var(--gutter);
+  padding: 0.65rem 1rem;
+  background: var(--paper);
+  transform: translateY(-200%);
 }
 
-.archive-hero {
-  padding-block: clamp(1.5rem, 4vw, 3rem) 1.15rem;
+.archive-skip:focus {
+  transform: none;
 }
 
-.archive-hero > p {
-  max-width: 40rem;
-  color: var(--archive-muted);
+.archive-masthead,
+.archive-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 0.55rem;
 }
 
-.archive-year > h2 {
-  margin-block: 1.65rem 0.7rem;
-  padding-bottom: 0.35rem;
-  border-bottom: 1px solid var(--archive-rule);
+.archive-masthead {
+  border-bottom: 1px solid var(--rule);
 }
 
-.archive-index-grid,
-.archive-film-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-  gap: 0.85rem;
+.archive-masthead nav,
+.archive-footer nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.15rem clamp(0.7rem, 2vw, 1.85rem);
+  font-size: 0.88rem;
+  font-weight: 600;
 }
 
-.archive-film-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.archive-index-grid,
-.archive-index-card ul {
-  list-style: none;
-  padding: 0;
-}
-
-.archive-index-grid > .archive-index-card {
-  margin-top: 0;
-}
-
-.archive-index-card,
-.archive-film {
-  min-width: 0;
-  padding: 1rem clamp(1rem, 2.7vw, 1.45rem);
-  background: var(--archive-card);
-  border: 1px solid var(--archive-rule);
-  border-radius: 0.5rem;
-  overflow-wrap: anywhere;
-}
-
-.archive-index-card h3 {
-  margin: 0 0 0.35rem;
-  font-size: 1.12rem;
-}
-
-.archive-index-card h3 a {
+.archive-masthead a,
+.archive-footer a,
+.archive-index-heading a,
+.archive-back,
+.archive-month-nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  text-decoration: none;
 }
 
-.archive-index-card ul {
-  color: var(--archive-muted);
+.archive-masthead a:hover,
+.archive-footer a:hover,
+.archive-back:hover,
+.archive-month-nav a:not(.archive-button):hover {
+  text-decoration: underline;
+}
+
+.archive-brand,
+.archive-footer-brand {
+  font: 400 clamp(1.8rem, 3vw, 2.35rem)/1.1 var(--display);
+  white-space: nowrap;
+}
+
+.archive-masthead .archive-app {
+  gap: 0.45rem;
+  padding-inline: 0.85rem;
+  color: var(--wine);
+  border: 1px solid var(--rule);
+}
+
+.archive-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  margin-block: clamp(1.6rem, 3.3vw, 3rem) clamp(2.7rem, 6vw, 5rem);
+}
+
+.archive-cover h1 {
+  margin-block: 0.7rem 1.15rem;
+  font: 400 clamp(5rem, 9.7vw, 9rem)/0.79 var(--display);
+  letter-spacing: -0.032em;
+}
+
+.archive-cover h1 span {
+  display: block;
+  color: var(--wine);
+}
+
+.archive-meta {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 650;
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+
+.archive-cover-intro {
+  max-width: 30ch;
+  margin-bottom: 1.3rem;
+  color: var(--muted);
+  font-size: clamp(0.98rem, 1.35vw, 1.2rem);
+}
+
+.cineclub-archive .archive-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.15rem;
+  min-height: 48px;
+  padding: 0.55rem 1rem;
+  background: var(--wine);
+  color: #fff8ed;
+  font-size: 0.88rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.archive-button:hover {
+  background: #572020;
+}
+
+.archive-button span,
+.archive-row-arrow {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.cineclub-archive .archive-button:focus-visible {
+  outline-color: var(--wine);
+}
+
+.archive-cover-art {
+  aspect-ratio: 1.5;
+  background: #3a1c19;
+}
+
+.archive-cover-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.archive-index-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--ink);
+}
+
+.archive-index-heading h2 {
+  font: 400 clamp(2.7rem, 6vw, 4.75rem)/0.95 var(--display);
+}
+
+.archive-index-heading nav {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.archive-index-heading a {
+  gap: 0.45rem;
+  border: 1px solid var(--rule);
+  padding-inline: 0.65rem;
+  font-size: 0.83rem;
+  font-weight: 650;
+}
+
+.archive-index-heading a:hover {
+  background: var(--blush);
+}
+
+.archive-year {
+  display: grid;
+  grid-template-columns: minmax(6rem, 0.2fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3.5rem);
+  padding-block: 0.75rem clamp(1.7rem, 5vw, 3.5rem);
+  scroll-margin-top: 1rem;
+}
+
+.archive-year h3 {
+  color: var(--wine);
+  font: 400 clamp(2.7rem, 6vw, 4.8rem)/1 var(--display);
+}
+
+.archive-year + .archive-year {
+  border-top: 1px solid var(--ink);
+}
+
+.archive-lineup-list > li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.cineclub-archive .archive-lineup {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.65fr) minmax(0, 1.75fr) 2.2rem;
+  gap: clamp(0.8rem, 2.3vw, 2.5rem);
+  align-items: center;
+  min-height: 84px;
+  padding: 0.7rem 0.45rem;
+  text-decoration: none;
+}
+
+.archive-lineup:hover {
+  background: var(--blush);
+}
+
+.archive-lineup time {
+  font: 400 clamp(1.75rem, 3vw, 2.55rem)/1 var(--display);
+}
+
+.archive-lineup-films {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.15rem 0.95rem;
+  color: var(--muted);
+  font-size: 0.86rem;
   line-height: 1.4;
-  margin-bottom: 0.25rem;
+  overflow-wrap: anywhere;
 }
 
-.archive-index-card li + li {
-  margin-top: 0.35rem;
+.archive-row-arrow {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  aspect-ratio: 1;
+  color: var(--wine);
+  border: 1px solid var(--rule);
+  border-radius: 50%;
 }
 
-.archive-film p.archive-film-meta {
-  margin: 0 0 0.25rem;
-  color: var(--archive-accent);
-  font-size: 0.82rem;
+.archive-lineup:hover .archive-row-arrow {
+  border-color: var(--wine);
+  background: var(--wine);
+  color: #fff8ed;
+}
+
+.archive-issue {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  margin-block: clamp(1.4rem, 4vw, 3rem) clamp(1.65rem, 5vw, 3.4rem);
+  padding: clamp(1.35rem, 5.5vw, 4.7rem);
+  background: #5a2525;
+  color: #fff5e9;
+}
+
+.archive-back {
+  gap: 0.45rem;
+  margin-top: -0.4rem;
+  font-size: 0.86rem;
+}
+
+.archive-issue h1 {
+  margin-block: 0.15rem 0.7rem;
+  font: 400 clamp(3.55rem, 8vw, 7.7rem)/0.89 var(--display);
+  letter-spacing: -0.025em;
+}
+
+.archive-issue-copy > p {
+  max-width: 47ch;
+  color: #f8ddcd;
+  font-size: clamp(1rem, 1.3vw, 1.19rem);
+}
+
+.archive-issue-contents h2 {
+  margin-bottom: 0.35rem;
+  color: #f8ddcd;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.archive-issue-contents li {
+  border-top: 1px solid #aa7470;
+}
+
+.archive-issue-contents li:last-child {
+  border-bottom: 1px solid #aa7470;
+}
+
+.archive-issue-contents a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding-block: 0.32rem;
+  text-decoration: none;
+}
+
+.archive-issue-contents a:hover {
+  text-decoration: underline;
+}
+
+.archive-film {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+  gap: clamp(1rem, 5vw, 5rem);
+  padding: clamp(1.4rem, 4vw, 3.5rem) 0;
+  border-top: 1px solid var(--rule);
 }
 
 .archive-film h2 {
-  margin: 0 0 0.75rem;
+  margin-top: 0.25rem;
+  font: 400 clamp(2.5rem, 5.6vw, 5.1rem)/0.98 var(--display);
+  overflow-wrap: anywhere;
+  scroll-margin-top: 1.5rem;
 }
 
-.archive-film h3 {
-  margin: 1.15rem 0 0.4rem;
-  color: var(--archive-accent);
-  font-size: 0.95rem;
+.archive-film:has(:target) h2 {
+  color: var(--wine);
+}
+
+.archive-film-notes {
+  max-width: 64ch;
+  font-size: clamp(1rem, 1.3vw, 1.13rem);
 }
 
 .archive-pick-note {
-  border-left: 2px solid var(--archive-rule);
-  padding-left: 0.75rem;
-  color: var(--archive-muted);
+  border-left: 2px solid var(--wine);
+  margin-bottom: 0.8rem;
+  padding-left: 0.85rem;
+  color: var(--muted);
 }
 
-.archive-pick-note strong {
+.archive-pick-note strong,
+.archive-question h3 {
   display: block;
-  font-size: 0.82rem;
-  color: var(--archive-accent);
+  margin-bottom: 0.23rem;
+  color: var(--wine);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
 }
 
-.archive-film .archive-reference {
-  margin-bottom: 0;
+.archive-question {
+  margin-top: 1rem;
+  padding: 0.82rem 1.05rem;
+  background: var(--blush);
+}
+
+.archive-reference {
+  display: inline-block;
+  padding-top: 0.65rem;
+  color: var(--muted);
   font-size: 0.85rem;
 }
 
 .archive-month-nav {
-  padding-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--ink);
 }
 
-@media (max-width: 42rem) {
-  .archive-film-grid {
+.archive-month-nav > a:not(.archive-button) {
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.archive-footer {
+  margin-top: 2.3rem;
+  padding-block: 1.05rem 1.6rem;
+  border-top: 1px solid var(--rule);
+}
+
+@media (max-width: 45rem) {
+  .archive-masthead {
+    align-items: start;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .archive-masthead nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .archive-cover,
+  .archive-issue,
+  .archive-film {
+    grid-template-columns: 1fr;
+  }
+
+  .archive-cover h1 {
+    font-size: clamp(4.6rem, 12.6vw, 6.5rem);
+    line-height: 0.88;
+  }
+
+  .archive-cover h1 span {
+    display: inline;
+  }
+
+  .archive-cover-intro {
+    max-width: 35ch;
+  }
+
+  .archive-year {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .cineclub-archive .archive-lineup {
+    grid-template-columns: minmax(0, 1fr) 2.2rem;
+    gap: 0.25rem 0.6rem;
+    padding-block: 0.8rem;
+  }
+
+  .archive-lineup time {
+    grid-row: 1;
+  }
+
+  .archive-lineup-films {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .archive-row-arrow {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+
+  .archive-issue {
+    align-items: start;
+  }
+
+  .archive-footer {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 23rem) {
+  .archive-lineup-films {
     grid-template-columns: 1fr;
   }
 }
