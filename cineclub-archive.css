@@ -1,28 +1,12 @@
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("/fonts/instrument-serif/latin-ext.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("/fonts/instrument-serif/latin.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
 .cineclub-archive {
-  --paper: #f5efe5;
-  --ink: #241c19;
-  --muted: #67544c;
-  --wine: #762a2b;
-  --rule: #c7b4a7;
+  --paper: var(--cafe-paper);
+  --ink: var(--cafe-ink);
+  --muted: var(--cafe-muted);
+  --wine: var(--cafe-wine);
+  --rule: var(--cafe-rule);
   --blush: #ebdbd0;
-  --display: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --gutter: clamp(1.125rem, 4.5vw, 4.5rem);
+  --display: var(--cafe-display);
+  --gutter: var(--cafe-gutter);
   margin: 0;
   min-height: 100vh;
   color: var(--ink);
@@ -60,87 +44,34 @@
   margin-inline: auto;
 }
 
-.archive-skip {
-  position: absolute;
-  z-index: 2;
-  top: 0.75rem;
-  left: var(--gutter);
-  padding: 0.65rem 1rem;
-  background: var(--paper);
-  transform: translateY(-200%);
-}
-
-.archive-skip:focus {
-  transform: none;
-}
-
-.archive-masthead,
-.archive-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding-block: 0.55rem;
-}
-
-.archive-masthead {
-  border-bottom: 1px solid var(--rule);
-}
-
-.archive-masthead nav,
-.archive-footer nav {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.15rem clamp(0.7rem, 2vw, 1.85rem);
-  font-size: 0.88rem;
-  font-weight: 600;
-}
-
-.archive-masthead a,
-.archive-footer a,
 .archive-index-heading a,
 .archive-back,
-.archive-month-nav a {
+.archive-month-nav a,
+.archive-cover-links a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   text-decoration: none;
 }
 
-.archive-masthead a:hover,
-.archive-footer a:hover,
 .archive-back:hover,
-.archive-month-nav a:not(.archive-button):hover {
+.archive-month-nav a:not(.archive-button):hover,
+.archive-cover-links a:hover {
   text-decoration: underline;
 }
 
-.archive-identity {
+.archive-cover-links {
   display: flex;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 0.1rem clamp(0.65rem, 1.8vw, 1.4rem);
+  gap: 0 1.25rem;
+  margin-top: 0.4rem;
 }
 
-.archive-parent {
-  gap: 0.35rem;
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-weight: 650;
-  white-space: nowrap;
-}
-
-.archive-brand,
-.archive-footer-brand {
-  font: 400 clamp(1.8rem, 3vw, 2.35rem)/1.1 var(--display);
-  white-space: nowrap;
-}
-
-.archive-masthead .archive-app {
-  gap: 0.45rem;
-  padding-inline: 0.85rem;
+.archive-cover-links a {
+  gap: 0.4rem;
   color: var(--wine);
-  border: 1px solid var(--rule);
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .archive-cover {
@@ -444,24 +375,7 @@
   font-weight: 600;
 }
 
-.archive-footer {
-  margin-top: 2.3rem;
-  padding-block: 1.05rem 1.6rem;
-  border-top: 1px solid var(--rule);
-}
-
 @media (max-width: 45rem) {
-  .archive-masthead {
-    align-items: start;
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .archive-masthead nav {
-    width: 100%;
-    justify-content: space-between;
-  }
-
   .archive-cover,
   .archive-issue,
   .archive-film {
@@ -510,10 +424,6 @@
     align-items: start;
   }
 
-  .archive-footer {
-    align-items: flex-start;
-    flex-wrap: wrap;
-  }
 }
 
 @media (max-width: 23rem) {
