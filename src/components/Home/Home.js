@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link as RouterLink } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { fetchChannelVideos } from "../../utils/youtube";
+import CafeIntro from "./CafeIntro.cjs";
 import Grid2 from "@mui/material/Grid2";
 import { Box, Button, Tabs, Tab, Typography, useMediaQuery } from "@mui/material";
 
@@ -134,7 +135,7 @@ const HomeComponent = () => {
         }}
       >
         <Grid2 size={12}>
-          <Typography component="h1" variant="h4" sx={{ mb: 2, textAlign: "center", fontSize: { xs: "1.75rem", sm: "2.25rem" } }}>Welcome to Akogare Cafe</Typography>
+          <CafeIntro />
         </Grid2>
         <Grid2 size={{ xs: 12, md: 9 }}>
           <Box

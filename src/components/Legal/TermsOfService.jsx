@@ -135,13 +135,7 @@ const TermsOfService = () => {
           <Divider sx={{ my: 3, backgroundColor: "rgba(255,255,255,0.1)" }} />
 
           <Typography variant="h4" component="h2" gutterBottom color="white">
-            Advertising and Third-Party Services
-          </Typography>
-          <Typography variant="body1" paragraph color="white">
-            This website uses Google AdSense to display advertisements. By using
-            our website, you agree to the display of these advertisements. We do
-            not control the content of these advertisements and are not
-            responsible for their content.
+            Third-Party Services
           </Typography>
           <Typography variant="body1" paragraph color="white">
             Our website integrates with various third-party services (YouTube,
