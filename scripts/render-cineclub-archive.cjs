@@ -1,5 +1,8 @@
 const { mkdirSync, readFileSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
+const { createElement: h } = require("react");
+const { renderToStaticMarkup } = require("react-dom/server");
+const { CafeHeader, CafeFooter } = require("../src/components/Site/CafeChrome.js");
 const archive = require("../content/cineclub-archive.json");
 
 const build = join(__dirname, "../build");
@@ -22,7 +25,7 @@ const monthName = id => monthLabel(id).split(" ")[0];
 const cover = "/cineclub-media/projection-room.webp";
 const arrow = symbol => `<span aria-hidden="true">${symbol}</span>`;
 
-function page({ title, description, pathname, body, isIndex = false }) {
+function page({ title, description, pathname, body }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -32,6 +35,7 @@ function page({ title, description, pathname, body, isIndex = false }) {
   <meta name="theme-color" content="#f5efe5">
   <link rel="canonical" href="${site}${pathname}">
   <link rel="preload" href="/fonts/instrument-serif/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cafe-site.css">
   <link rel="stylesheet" href="/cineclub-archive.css">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
@@ -39,32 +43,12 @@ function page({ title, description, pathname, body, isIndex = false }) {
   <title>${escape(title)} | Akogare Cafe</title>
 </head>
 <body class="cineclub-archive">
-  <a class="archive-skip" href="#archive-main">Skip to content</a>
-  <header class="archive-masthead archive-width">
-    <div class="archive-identity">
-      <a class="archive-parent" href="/">${arrow("←")} Akogare Cafe</a>
-      <a class="archive-brand" href="${base}"${isIndex ? ' aria-current="page"' : ''}>CineClub Cafe</a>
-    </div>
-    <nav aria-label="Site navigation">
-      ${isIndex ? '<a href="#lineups">Lineups</a>' : `<a href="${base}">Archive</a>`}
-      <a href="/guides/cineclub/">Club guide</a>
-      <a class="archive-app" href="${club}/">Open CineClub ${arrow("↗")}</a>
-    </nav>
-  </header>
+  <a class="cafe-skip" href="#archive-main">Skip to content</a>
+  ${renderToStaticMarkup(h(CafeHeader, { path: pathname }))}
   <main id="archive-main">
     ${body}
   </main>
-  <footer class="archive-footer archive-width">
-    <a class="archive-footer-brand" href="/">Akogare Cafe</a>
-    <nav aria-label="Akogare Cafe pages">
-      <a href="/#/shogi">Shogi</a>
-      <a href="/#/music">Music</a>
-      <a href="/#/portfolio">Portfolio</a>
-      <a href="/#/about">About</a>
-      <a href="/#/contact">Contact</a>
-      <a href="/#/privacy">Privacy</a>
-    </nav>
-  </footer>
+  ${renderToStaticMarkup(h(CafeFooter))}
 </body>
 </html>
 `;
@@ -127,13 +111,16 @@ writePage(base, page({
   title: "CineClub Cafe Film Archive",
   description: "Explore CineClub Cafe’s monthly film lineups, selection notes and discussion questions.",
   pathname: base,
-  isIndex: true,
   body: `<header class="archive-cover archive-width">
       <div class="archive-cover-copy">
         <p class="archive-meta">${monthLabel(earliest.monthId)} – ${monthLabel(latest.monthId)}</p>
         <h1>Film <span>archive</span></h1>
         <p class="archive-cover-intro">Browse ${filmCount} club picks, with viewing notes and a discussion question for every film.</p>
         <a class="archive-button" href="${monthPath(latest.monthId)}">Open the ${monthName(latest.monthId)} lineup ${arrow("→")}</a>
+        <nav class="archive-cover-links" aria-label="CineClub Cafe">
+          <a href="/guides/cineclub/">Club guide</a>
+          <a href="${club}/">Open CineClub Cafe ${arrow("↗")}</a>
+        </nav>
       </div>
       <div class="archive-cover-art">
         <img src="${cover}" srcset="/cineclub-media/projection-room-small.webp 720w, ${cover} 1280w" sizes="(max-width: 45rem) 94vw, (max-width: 90rem) 54vw, 46rem" width="1280" height="960" alt="Red velvet seats in an independent cinema lit by a projector beam" fetchpriority="high">
